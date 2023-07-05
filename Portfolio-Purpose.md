@@ -6,3 +6,4 @@ The sub-goals are:
 * To show the full software life cycle development process from ideation to operation and maintenance.
 * To implement a front-end SPA (Single Page Application), API, data model, and database.
 * To have a working application that uses the webstack to perform CRUD operations (Create, Read, Update, and Delete).
+* To show how a project can be managed in a collaborative team environment by using a tracking platform.
