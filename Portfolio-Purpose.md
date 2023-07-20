@@ -8,5 +8,3 @@ The sub-goals are:
 * To have a working application that uses the webstack to perform CRUD operations (Create, Read, Update, and Delete).
 * To show how a project can be managed in a collaborative team environment by using a tracking platform.
 
-
-[Purpose SubPage](Purpose-SubPage)
