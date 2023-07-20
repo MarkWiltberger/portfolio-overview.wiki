@@ -1,13 +1,13 @@
 Welcome to the portfolio-overview wiki!
 
 
-The Purpose of the Portfolio Wiki is [here](Portfolio-Purpose).
+The [Purpose of the Portfolio Wiki](Portfolio-Purpose) is [here](Portfolio-Purpose).
 
 
-The transaction-backend repository is described [here](transaction‐backend).
+The [transaction-backend repository](transaction‐backend) is described [here](transaction‐backend).
 
 
-The transaction-frontend repository is described [here](transaction‐frontend).
+The [transaction-frontend repository](transaction‐frontend) is described [here](transaction‐frontend).
 
 
 [Setting up the DEV environment](Setting-up-the-DEV-environment)
